@@ -10,6 +10,8 @@ This is the open-source version of Free Enterprise 4.x. It contains the full fun
 
 Basic setup instructions are included here; for a more detailed guide, visit https://wiki.ff4fe.com/doku.php?id=dev:setup_guide
 
+Comprehensive in-repository developer documentation is available in [`docs/`](docs/README.md), including architecture, randomizer feature development, and SNES ROM modification guides.
+
 ## Initial Setup
 
 - Minimum requirements: Python 3.7

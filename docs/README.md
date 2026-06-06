@@ -13,6 +13,7 @@ This directory explains how Free Enterprise 4 turns a clean **Final Fantasy II U
 | [Adding randomizer features](adding-randomizer-features.md) | You are implementing a new flag, randomized choice, database field, spoiler entry, or Python randomizer module. |
 | [Changing the SNES ROM](rom-modification-guide.md) | You need to change events, text, data tables, graphics, raw bytes, or 65816 behavior. |
 | [F4C and preprocessing reference](f4c-and-preprocessor.md) | You need examples of the script language, constants, patch blocks, or conditional/substitution syntax. |
+| [F4C scripting cookbook](f4c-scripting-cookbook.md) | You want a hands-on, example-heavy guide to writing events, text, patches, shops, battles, maps, and generated scripts. |
 
 ## The shortest useful mental model
 

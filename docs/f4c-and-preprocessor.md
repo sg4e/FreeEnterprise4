@@ -2,6 +2,8 @@
 
 This is a practical project-specific guide, not a complete formal language specification. The authoritative implementation lives in `f4c/grammar*.lark` and `f4c/compile_*.py`; use checked-in scripts and `f4c/dump.*` as examples.
 
+For a longer hands-on guide with many complete and end-to-end examples, see the [F4C scripting cookbook](f4c-scripting-cookbook.md).
+
 ## Compilation inputs
 
 `f4c.compile(input_rom, output_rom, *scripts, options=...)` accepts:

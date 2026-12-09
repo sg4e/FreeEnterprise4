@@ -115,8 +115,8 @@ event($1C) {
     }
 
     pause 6
-    
-    // activate all possibly-deactivated NPCs 
+
+    // activate all possibly-deactivated NPCs
     // that we need for vignettes
     [#B #ActivateNPC #npc.fe_BaronYang 0]
     [#B #ActivateNPC #npc.DoubleDoor16 1]
@@ -210,7 +210,7 @@ msfpatch {
 
 msfpatch {
     Ending_TextCodes_Hook:
-        // perform 0A check from displaced code 
+        // perform 0A check from displaced code
         // and simulate behavior
         cmp #$0a
         bne $04
@@ -434,7 +434,7 @@ msfpatch {
         stz $3e  // erase leading zeroes
         jsr $_Ending_TextCodes_Number_ThreeDigitFromX
         jmp $_Ending_TextCodes_Return
-        
+
     Ending_TextCodes_Stats_Bosses:
         lda $_Stats_Bosses
         stz $3e  // erase leading zeroes
@@ -504,9 +504,9 @@ msfpatch {
         phx
         ldx #$000f
         stz $a9,x
-        dex 
+        dex
         bpl $fb
-        plx 
+        plx
         stx $ad
         ldx $17eb
         stx $a9
@@ -772,54 +772,12 @@ text($22d800 bus) {
 
 ~~~~~~~~~~~B0ARDFACE
 
-~~~~~~~~~~MXZV   WYLEM
-
-~~~~~~~~~~RIVERSMCCOWN
-
-~~~~~~~~~~~SCHALAKITTY
-
-~~~~~~CALMLAMITY   XENOCAT
-
-
-~~~~additional programming by
-
-~~~~~~~~~~~~~~CROW
-~~~~~~~~~~~MYSELF086
-~~~~~~~~~~CASSIDYMOEN
+~~~~~~~~~~~~~~SG4E
 
 ~~~~~~~~~special thanks
 
-~~~~~~~~~~~~PINKPUFF
-~~~~~~~~~~~CHILLYFEEZ
-~~~~~~~~~~~GRIMOIRELD
-~~~~~~~~~~DRAVENHEART
-~~~~~~~~~~~PENGUIN8R
-~~~~~~~~~~~~~NETARA
-~~~~~~~~~~~~~NEERRM
-~~~~~~~~~~~FCOUGHLIN
-~~~~~~~~~~INVENERABLE
-~~~~~~~~~~DARKPALADIN
-~~~~~~~~~~~~AEXODEN
-~~~~~~~~~~~~DEMERINE
-~~~~~~~~~~~~ELMAGUS
-~~~~~~~~~~~~KHOBAHI
-~~~~~~~~~~~~~SIMBU
-~~~~~~~~~~~~KIRCHIN
-~~~~~~~~~~~~PUWEXIL
-~~~~~~~~~~~~~MYRIA
-~~~~~~~~~~~~FLEURY14
-~~~~~~~~~~BAKASHINOBI
-~~~~~~~~~~~~ANTIDALE
-~~~~~~~~~MOONBLAZEWOLF
-~~~~~~~~~~~~POIDRAC
-~~~~~~~~~MAGGIETHEKATT
-~~~~~~~~~~~~SMAEPDII
-~~~~~~~~~~~DUSTYGRIFF
-~~~~~~~~~~~~ALLISELE
-~~~~~~~~~~~~SOLERAS
-~~~~~~~~~POSSUMORPHEUS
-~~~~~~~~~~~~ASUKA424
-~~~~~~~~~~~~NYOBARI
+~~~~~~~~~~~~HOLOLIVE
+~~~~~~~~~~~~MEKPARK
 {% vintage shoutout : %}
 
 

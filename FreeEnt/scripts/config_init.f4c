@@ -11,12 +11,12 @@ msfpatch {
 
         sta $16ac     // battle speed = 1
         sta $16ad     // battle message speed = 1
+        sta $_FlashSetting // flash fx enabled
 
         inc a
         sta $16af     // cancel button = B
         sta $16b1     // L button is also confirm?
         sta $16b6     // dash = auto
-        sta $_FlashSetting // flash fx disabled
 
         // %encounter default off%
         sta $_EncounterSetting
